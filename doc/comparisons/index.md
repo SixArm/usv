@@ -38,7 +38,7 @@ Unicode separated values (USV) is similar to these formats, plus offers more cap
 ## Example for ASCII Separated Values (ASV)
 
 ```asv
-a\u001FB\u001F\u001Ec\u001FD\u001F\u001E
+a\u001Fb\u001F\u001Ec\u001Fd\u001F\u001E
 ```
 
 USV with symbols:
@@ -50,7 +50,7 @@ a␟b␟␞c␟d␟␞
 USV with controls is identical to ASV:
 
 ```usv
-a\u001FB\u001F\u001Ec\u001FD\u001F\u001E
+a\u001Fb\u001F\u001Ec\u001Fd\u001F\u001E
 ```
 
 
@@ -73,8 +73,8 @@ c␟d␟␞
 USV with controls:
 
 ```usv
-a\u001FB\u001F\u001E
-c\u001FD\u001F\u001E
+a\u001Fb\u001F\u001E
+c\u001Fd\u001F\u001E
 ```
 
 
@@ -97,8 +97,8 @@ c␟d␟␞
 USV with controls:
 
 ```usv
-a\u001FB\u001F\u001E
-c\u001FD\u001F\u001E
+a\u001Fb\u001F\u001E
+c\u001Fd\u001F\u001E
 ```
 
 
@@ -120,8 +120,8 @@ c␟d␟␞
 USV with controls:
 
 ```usv
-a\u001FB\u001F\u001E
-c\u001FD\u001F\u001E
+a\u001Fb\u001F\u001E
+c\u001Fd\u001F\u001E
 ```
 
 
@@ -156,8 +156,8 @@ USV with controls:
 
 ```usv
 Sheet 1\u001F\u001E
-a\u001FB\u001F\u001E
-c\u001FD\u001F\u001E
+a\u001Fb\u001F\u001E
+c\u001Fd\u001F\u001E
 \u001D
 Sheet 2\u001F\u001E
 e\u001Ff\u001F\u001E
